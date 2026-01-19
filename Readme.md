@@ -2,8 +2,6 @@
 
 **CreaterSite** is a full-stack SaaS platform that allows users to generate custom websites instantly using Artificial Intelligence. Built with the PERN stack (PostgreSQL, Express, React, Node.js), it features a credit-based system, Stripe payments, and real-time code generation.
 
-🔴 **[Live Demo](YOUR_DEPLOYMENT_LINK_HERE)** | 📄 **[Documentation](YOUR_DOCS_LINK_IF_ANY)**
-
 ---
 
 ## ✨ Key Features
@@ -24,7 +22,7 @@
 - **Database:** PostgreSQL (Managed by **Neon**)
 - **Media Storage:** **Cloudinary**
 - **Payments:** Stripe API
-- **AI Model:** [Insert Model Name]
+- **AI Model:**GLM-4-Air**
 
 ---
 
@@ -35,6 +33,6 @@ Follow these steps to run the project locally.
 ### 1. Clone the repository
 
 ```bash
-git clone [https://github.com/your-username/creatersite.git](https://github.com/your-username/creatersite.git)
-cd creatersite
+git clone [https://github.com/R123456-123/CreaterSite]
+cd client
 ```
