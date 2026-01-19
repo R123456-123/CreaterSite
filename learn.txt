@@ -1,0 +1,65 @@
+Project name - CreaterSite
+-> npm create vite@latest (react + typescript)
+-> update title in index.html
+-> clear code of App.tsx and do rafce
+-> delete App.css
+-> index.css clear
+-> update favicon in title in index.html
+-> in index.css put outfit fonts from google fonts, and add tailwind css
+-> index.html <body class="bg-black">
+-> updates in vite.config.ts
+-> types folder for type of user data, from assets put index.ts file
+-> npm i react-router-dom lucide-react
+-> add <BrowserRouter></BrowserRouter> tag around app in main.tsx
+-> make folders pages, components
+-> pages make pages 7
+-> make routes in App.tsx
+-> from prebuiltUi take frontend design, component hero section
+-> paste it to Home.tsx update it as necessary {at last we change the logos with question }
+-> in components folder make Navbar.tsx and copy code of Navbar-> then in Navbar.tsx update a with Link tags
+-> mount <Navbar /> in App.tsx
+-> MyProjects.tsx
+-> make footer.jsx for MyProjects page
+-> copy everything from MyProjects page and paste in Community page because same design some changes
+-> Pricing page ui from prebuiltUi
+-> Projects page
+-> some changes in index.css
+-------------------------------------------14-1-2026
+-> work on Projects Page
+-------------------------------------------18-1-2026
+-> make sidebar component and mount in Projects.tsx
+-> ProjectPreview component
+
+
+{
+-> new project standard
+    src/
+├── assets/         # Images, fonts, global static files
+├── components/     # Reusable UI (Buttons, Inputs, Navbars)
+│   ├── ui/         # Generic primitives (Button.tsx)
+│   └── specialized/# Domain specific (UserCard.tsx)
+├── pages/          # Full views (Home.tsx, Login.tsx)
+├── layouts/        # Wrappers (DashboardLayout.tsx, AuthLayout.tsx)
+├── hooks/          # Custom logic (useAuth.ts, useTheme.ts)
+├── services/       # API calls (api.ts, authService.ts)
+├── types/          # TypeScript interfaces (User.ts, Product.ts)
+├── utils/          # Helper functions (dateFormatter.ts)
+└── App.tsx         # Main routing setup
+
+-> modern way to start react project
+
+-   npm create vite@latest my-app -- --template react-ts
+    cd my-app
+    npm install
+    npm run dev
+
+-   npx create-next-app@latest
+
+-> Virtual DOM vs. Real DOM
+
+- Expensive: Updating the Real DOM is slow because it often triggers a Reflow (calculating layout/geometry) and a Repaint (drawing pixels) for the entire tree or large sections of it.
+
+- Reconciliation: React creates a lightweight copy of the DOM (Virtual DOM). When state changes, it creates a new Virtual DOM tree and compares it to the previous one (Diffing). It then calculates the minimum number of changes required and updates the Real DOM in a single batch process.
+
+
+}
